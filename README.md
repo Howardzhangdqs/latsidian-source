@@ -40,7 +40,7 @@ Standard academic elements supported:
 
 ## Installation
 
-1. Download the latest release from the [Releases](https://github.com/latsidian/latsidian/releases) page
+1. Download the latest release from the [Releases](https://github.com/Howardzhangdqs/latsidian) repo
 2. Extract to your vault's `.obsidian/themes/` folder
 3. Enable in **Settings → Appearance → Themes**
 
