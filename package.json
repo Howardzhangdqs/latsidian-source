@@ -1,0 +1,27 @@
+{
+  "name": "obsidian-latex-theme",
+  "version": "1.0.0",
+  "description": "A clean LaTeX-style theme for Obsidian based on LaTeX.css",
+  "scripts": {
+    "build": "bun run clean && bun src-build.js",
+    "build:src": "bun src-build.js",
+    "dev": "bun src-build.js && echo 'Watching for changes... (需要手动重新运行)'",
+    "clean": "rm -rf dist",
+    "preview": "echo 'CSS编译完成，查看 dist/ 目录'"
+  },
+  "keywords": [
+    "obsidian",
+    "theme",
+    "latex",
+    "academic",
+    "minimal"
+  ],
+  "author": "HowardZhangdqs",
+  "license": "MIT",
+  "devDependencies": {
+    "cssnano": "^7.1.1",
+    "postcss": "^8.5.6",
+    "postcss-discard-comments": "^7.0.4",
+    "postcss-prettify": "^0.3.4"
+  }
+}

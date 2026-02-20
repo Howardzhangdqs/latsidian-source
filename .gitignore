@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.claude
+CLAUDE.md
+
+*.zip
+
+pnpm-lock.yaml
+bun.lock
