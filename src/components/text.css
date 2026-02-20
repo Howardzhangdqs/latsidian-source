@@ -1,0 +1,45 @@
+/* Text Styles */
+/* Text Justification */
+body.justify-text .markdown-preview-view,
+body.justify-text .markdown-source-view {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  -moz-hyphens: auto;
+}
+
+/* Paragraph Indentation */
+body.indent-paragraphs .markdown-preview-view p:not(.no-indent),
+body.indent-paragraphs .markdown-source-view p:not(.no-indent) {
+  text-indent: var(--text-indent-size);
+}
+
+body.indent-paragraphs .markdown-preview-view p.no-indent,
+body.indent-paragraphs .markdown-source-view p.no-indent,
+body.indent-paragraphs .markdown-preview-view h1 + p,
+body.indent-paragraphs .markdown-preview-view h2 + p,
+body.indent-paragraphs .markdown-preview-view h3 + p,
+body.indent-paragraphs .markdown-preview-view h4 + p,
+body.indent-paragraphs .markdown-preview-view h5 + p,
+body.indent-paragraphs .markdown-preview-view h6 + p,
+body.indent-paragraphs .markdown-preview-view li p {
+  text-indent: 0;
+}
+
+/* Links */
+.markdown-preview-view a,
+.markdown-source-view a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.markdown-preview-view a:hover,
+.markdown-source-view a:hover {
+  color: var(--text-accent-hover);
+  text-decoration: underline;
+}
+
+.markdown-preview-view a:focus {
+  outline-offset: 2px;
+  outline: 2px solid var(--text-accent);
+}

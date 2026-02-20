@@ -1,0 +1,48 @@
+/* Headings */
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  font-weight: var(--font-weights-headers);
+  line-height: var(--font-line-height-headers);
+  color: var(--text-normal);
+  margin-top: 1.5em;
+  margin-bottom: 0.8em;
+}
+
+.markdown-preview-view h1 {
+  font-size: 2.5rem;
+  line-height: 3.25rem;
+  margin-bottom: 1.625rem;
+  text-align: center;
+}
+
+.markdown-preview-view h2 {
+  font-size: 1.7rem;
+  line-height: 2rem;
+  margin-top: 3rem;
+}
+
+.markdown-preview-view h3 {
+  font-size: 1.4rem;
+  margin-top: 2.5rem;
+}
+
+.markdown-preview-view h4 {
+  font-size: 1.2rem;
+  margin-top: 2rem;
+}
+
+.markdown-preview-view h5 {
+  font-size: 1rem;
+  margin-top: 1.8rem;
+}
+
+.markdown-preview-view h6 {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: normal;
+  margin-top: 2.5rem;
+}

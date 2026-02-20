@@ -1,0 +1,25 @@
+/* FandolSong Chinese Font */
+@font-face {
+  font-family: 'FandolSong';
+  src: url('../../fonts/FandolSong-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FandolSong';
+  src: url('../../fonts/FandolSong-Bold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* FandolFang - For Chinese text in code blocks */
+@font-face {
+  font-family: 'FandolFang';
+  src: url('../../fonts/FandolFang-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

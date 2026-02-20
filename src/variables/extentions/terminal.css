@@ -1,0 +1,8 @@
+.xterm-rows {
+    font-family: "JetBrainsMono Nerd Font", Consolas, "Courier New", monospace !important;
+}
+
+/* xterm-rows 的所有子元素继承字体设置 */
+.xterm-rows * {
+    font-family: "JetBrainsMono Nerd Font", Consolas, "Courier New", monospace !important;
+}

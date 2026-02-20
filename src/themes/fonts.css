@@ -1,0 +1,26 @@
+/* Font Theme Classes */
+body.latin-modern {
+  --font-text-theme: 'Latin Modern', 'Latin Modern Math', Georgia, Cambria, 'Times New Roman', Times, serif;
+}
+
+body.libertinus {
+  --font-text-theme: 'Libertinus', 'Libertinus Math', Georgia, Cambria, 'Times New Roman', Times, serif;
+}
+
+body.times {
+  --font-text-theme: 'Times New Roman', Times, Georgia, Cambria, serif;
+}
+
+body.simsun {
+  --font-text-theme: 'SimSun', '宋体', 'SimHei', 'Microsoft YaHei', sans-serif;
+}
+
+/* FandolSong Chinese font theme */
+body.fandol-song {
+  --font-text-theme: 'FandolSong', 'Latin Modern', 'Latin Modern Math', Georgia, Cambria, 'Times New Roman', Times, serif;
+}
+
+/* Default font with Chinese support */
+body {
+  --font-text-theme: 'Latin Modern', 'Latin Modern Math', 'FandolSong', 'SimSun', '宋体', 'Noto Serif SC', 'Source Han Serif SC', Georgia, Cambria, 'Times New Roman', Times, serif;
+}

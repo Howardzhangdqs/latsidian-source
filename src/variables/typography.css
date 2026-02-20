@@ -1,0 +1,19 @@
+/* Typography Variables */
+:root {
+  --font-text-size: 16px;
+  --font-line-height: 1.8;
+  --font-line-height-headers: 1.3;
+  --font-text-weights: normal;
+  --font-weights-headers: bold;
+
+  /* LaTeX-specific variables */
+  --text-indent-size: 1.463rem;
+
+  /* Obsidian-specific */
+  --font-monospace: 'CMUNTT', 'Fira Code Retina', 'Consolas', 'Monaco', 'FandolFang', monospace;
+  --font-monospace-theme: 'CMUNTT', 'Fira Code Retina', 'Consolas', 'Monaco', 'FandolFang', monospace;
+}
+
+/* Font Family Classes - moved to themes/fonts.css */
+
+/* Default font with Chinese support - moved to body in base.css */

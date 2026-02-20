@@ -1,0 +1,42 @@
+/* Font Faces - Additional Fonts */
+@font-face {
+  font-family: 'Times New Roman';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./fonts/Times_New_Roman.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Times New Roman';
+  font-style: italic;
+  font-weight: normal;
+  src: url('./fonts/Times_New_Roman_Italic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Times New Roman';
+  font-style: normal;
+  font-weight: bold;
+  src: url('./fonts/Times_New_Roman_Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Times New Roman';
+  font-style: italic;
+  font-weight: bold;
+  src: url('./fonts/Times_New_Roman_Bold_Italic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SimKai';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./fonts/simkai.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SimSun';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./fonts/simsun.ttf') format('truetype');
+}

@@ -1,0 +1,87 @@
+/*!
+ * LaTeX Theme for Obsidian
+ * Based on LaTeX.css (https://latex.vercel.app/)
+ * Source: https://github.com/vincentdoerig/latex-css
+ * Licensed under MIT (https://github.com/vincentdoerig/latex-css/blob/master/LICENSE)
+*/
+
+/* @settings
+name: LaTeX Theme
+id: latex-theme
+settings:
+	-
+		id: font-family
+		title: Font Family
+		description: Choose the main font family for the theme
+		type: class-select
+		allowEmpty: false
+		default: latin-modern
+		options:
+			-
+				label: Latin Modern
+				value: latin-modern
+			-
+				label: Libertinus
+				value: libertinus
+			-
+				label: Times New Roman
+				value: times
+			-
+				label: SimSun (宋体)
+				value: simsun
+	-
+		id: theme-mode
+		title: Theme Mode
+		description: Choose between light and dark mode
+		type: class-select
+		allowEmpty: false
+		default: theme-light
+		options:
+			-
+				label: Light
+				value: theme-light
+			-
+				label: Dark
+				value: theme-dark
+	-
+		id: justify-text
+		title: Justify Text
+		description: Enable text justification for LaTeX-like appearance
+		type: class-toggle
+		default: true
+	-
+		id: indent-paragraphs
+		title: Indent Paragraphs
+		description: Enable paragraph indentation like in LaTeX documents
+		type: class-toggle
+		default: true
+	-
+		id: line-height
+		title: Line Height
+		description: Adjust the line height for better readability
+		type: variable-slider
+		default: 1.8
+		min: 1.4
+		max: 2.2
+		step: 0.1
+	-
+		id: font-size
+		title: Base Font Size
+		description: Adjust the base font size
+		type: variable-number-slider
+		default: 16
+		min: 12
+		max: 24
+		step: 1
+		format: px
+*/
+
+/* Import all modules */
+@import './fonts/index.css';
+@import './variables/index.css';
+@import './components/index.css';
+@import './layouts/index.css';
+@import './themes/index.css';
+
+/* Import modules for extensions */
+@import './variables/extentions/terminal.css';

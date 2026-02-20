@@ -1,0 +1,41 @@
+/* Light Theme Variables */
+:root {
+  /* Colors - Light Theme */
+  --background-primary: hsl(210, 20%, 98%);
+  --background-primary-alt: hsl(210, 20%, 96%);
+  --background-secondary: hsl(210, 20%, 94%);
+  --background-secondary-alt: hsl(210, 20%, 92%);
+  --background-accent: hsl(210, 28%, 93%);
+  --text-normal: hsl(0, 5%, 10%);
+  --text-muted: hsl(0, 5%, 30%);
+  --text-faint: hsl(0, 5%, 50%);
+  --text-accent: hsl(0, 100%, 33%);
+  --text-accent-hover: hsl(0, 100%, 25%);
+  --link-color: var(--text-accent);
+  --link-external-color: var(--text-accent);
+  --link-external-decoration: underline;
+  --border-color: hsl(210, 10%, 80%);
+  --border-width: 1.36px;
+  --border-width-thin: 1.36px;
+  --border-width-thick: 2.27px;
+  --table-border-color: black;
+  --list-marker-color: black;
+  --code-background: hsl(210, 28%, 93%);
+  --code-normal: hsl(0, 5%, 10%);
+  --kbd-bg-color: hsl(210, 5%, 100%);
+  --kbd-border-color: hsl(210, 5%, 70%);
+  --tag-background: hsl(210, 20%, 94%);
+  --tag-border-color: hsl(210, 10%, 70%);
+
+  /* LaTeX-specific variables */
+  --sidenote-target-border-color: hsl(55, 55%, 70%);
+  --footnotes-border-color: hsl(0, 0%, 39%);
+  --proof-symbol-filter: none;
+}
+
+body {
+  --list-marker-color: black;
+
+  --font-monospace: 'CMUNTT', 'Fira Code Retina', 'Consolas', 'Monaco', 'FandolFang', monospace;
+  --font-monospace-theme: 'CMUNTT', 'Fira Code Retina', 'Consolas', 'Monaco', 'FandolFang', monospace;
+}

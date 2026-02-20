@@ -1,0 +1,49 @@
+/* Code Styling */
+.markdown-preview-view code,
+.markdown-preview-view pre,
+.markdown-source-view code,
+.markdown-source-view pre {
+  font-family: var(--font-monospace);
+  font-size: 85%;
+  hyphens: none;
+}
+
+.HyperMD-codeblock {
+  font-family: var(--font-monospace) !important;
+  hyphens: none;
+}
+
+.markdown-preview-view pre,
+.markdown-source-view pre {
+  padding: 1rem 1.4rem;
+  max-width: 100%;
+  overflow: auto;
+  border-radius: 4px;
+  background: var(--code-background);
+}
+
+.markdown-preview-view pre code,
+.markdown-source-view pre code {
+  font-size: 95%;
+  position: relative;
+  background: transparent;
+  padding: 0;
+}
+
+.markdown-preview-view :not(pre)>code,
+.markdown-source-view :not(pre)>code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: 100%;
+}
+
+/* Keyboard Key Styling */
+.markdown-preview-view kbd {
+  background: var(--kbd-bg-color);
+  border: 1px solid var(--kbd-border-color);
+  border-radius: 2px;
+  padding: 2px 4px;
+  font-size: 75%;
+  font-family: var(--font-monospace);
+}

@@ -1,0 +1,8 @@
+/* Blockquotes */
+.markdown-preview-view blockquote {
+  margin: 1.5em 0;
+  padding: 0.5em 1.5em;
+  border-left: 4px solid var(--border-color);
+  background: var(--background-secondary);
+  font-style: italic;
+}

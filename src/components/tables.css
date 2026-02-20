@@ -1,0 +1,240 @@
+/* Tables - Preview Mode */
+.markdown-preview-view table,
+.markdown-rendered table:not(.table-editor) {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: auto;
+  max-width: 100%;
+  border-top: var(--border-width-thick) solid var(--table-border-color) !important;
+  border-bottom: var(--border-width-thick) solid var(--table-border-color) !important;
+  margin: 1.5em 0;
+  counter-increment: caption;
+}
+
+/* Force black borders in light mode */
+.theme-light .markdown-preview-view table,
+.theme-light .markdown-rendered table:not(.table-editor) {
+  border-top-color: black !important;
+  border-bottom-color: black !important;
+}
+
+.theme-light .markdown-preview-view table th,
+.theme-light .markdown-rendered table:not(.table-editor) th {
+  border-bottom-color: black !important;
+}
+
+.theme-light .markdown-preview-view table td,
+.theme-light .markdown-rendered table:not(.table-editor) td {
+  border-top-color: black !important;
+  border-bottom-color: black !important;
+}
+
+/* Add bottom border on column table headings - Preview Mode */
+.markdown-preview-view table th,
+.markdown-rendered table:not(.table-editor) th {
+  font-weight: bold;
+  padding: 0.5rem;
+  border-bottom: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+.markdown-preview-view table td,
+.markdown-rendered table:not(.table-editor) td {
+  text-align: left;
+  padding: 0.5rem;
+  line-height: 1.1;
+  border: none !important;
+}
+
+/* Handle HTML align attribute in Preview Mode */
+.markdown-preview-view table td[align="center"],
+.markdown-preview-view table th[align="center"],
+.markdown-rendered table:not(.table-editor) td[align="center"],
+.markdown-rendered table:not(.table-editor) th[align="center"] {
+  text-align: center !important;
+}
+
+.markdown-preview-view table td[align="right"],
+.markdown-preview-view table th[align="right"],
+.markdown-rendered table:not(.table-editor) td[align="right"],
+.markdown-rendered table:not(.table-editor) th[align="right"] {
+  text-align: right !important;
+}
+
+.markdown-preview-view table td[align="left"],
+.markdown-preview-view table th[align="left"],
+.markdown-rendered table:not(.table-editor) td[align="left"],
+.markdown-rendered table:not(.table-editor) th[align="left"] {
+  text-align: left !important;
+}
+
+/* Add top border to first row - Preview Mode */
+.markdown-preview-view table>tbody>tr:first-child>td,
+.markdown-preview-view table>tbody>tr:first-child>th,
+.markdown-rendered table:not(.table-editor)>tbody>tr:first-child>td,
+.markdown-rendered table:not(.table-editor)>tbody>tr:first-child>th {
+  border-top: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+/* Add bottom border to last row - Preview Mode */
+.markdown-preview-view table>tbody>tr:last-child>td,
+.markdown-preview-view table>tbody>tr:last-child>th,
+.markdown-rendered table:not(.table-editor)>tbody>tr:last-child>td,
+.markdown-rendered table:not(.table-editor)>tbody>tr:last-child>th {
+  border-bottom: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+/* Table caption - Preview Mode */
+.markdown-preview-view caption,
+.markdown-rendered caption {
+  text-align: left;
+  font-size: 0.923em;
+  padding: 0 0.25em 0.25em;
+  width: 100%;
+  margin-left: 0;
+}
+
+.markdown-preview-view caption::before,
+.markdown-rendered caption::before {
+  content: 'Table ' counter(caption) '. ';
+  font-weight: bold;
+}
+
+/* Tables - Edit Mode */
+.markdown-source-view.mod-cm6 .cm-table-widget {
+  margin: 1.5em 0;
+}
+
+.markdown-source-view.mod-cm6 .table-wrapper {
+  border-top: var(--border-width-thick) solid var(--table-border-color);
+  border-bottom: var(--border-width-thick) solid var(--table-border-color);
+}
+
+/* Force black borders in light mode - Edit Mode */
+.theme-light .markdown-source-view.mod-cm6 .table-wrapper {
+  border-top-color: black !important;
+  border-bottom-color: black !important;
+}
+
+.markdown-source-view.mod-cm6 table.table-editor {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: none !important;
+}
+
+/* Reset all borders first - Edit Mode */
+.markdown-source-view.mod-cm6 .table-editor th,
+.markdown-source-view.mod-cm6 .table-editor td {
+  text-align: left;
+  padding: 0.5rem;
+  line-height: 1.1;
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+}
+
+/* Handle HTML align attribute in Edit Mode */
+.markdown-source-view.mod-cm6 .table-editor td[align="center"],
+.markdown-source-view.mod-cm6 .table-editor th[align="center"] {
+  text-align: center !important;
+}
+
+.markdown-source-view.mod-cm6 .table-editor td[align="right"],
+.markdown-source-view.mod-cm6 .table-editor th[align="right"] {
+  text-align: right !important;
+}
+
+.markdown-source-view.mod-cm6 .table-editor td[align="left"],
+.markdown-source-view.mod-cm6 .table-editor th[align="left"] {
+  text-align: left !important;
+}
+
+/* Ensure cell wrappers inherit alignment */
+.markdown-source-view.mod-cm6 .table-editor td[align="center"] .table-cell-wrapper,
+.markdown-source-view.mod-cm6 .table-editor th[align="center"] .table-cell-wrapper {
+  text-align: center !important;
+  display: flex;
+  justify-content: center;
+}
+
+.markdown-source-view.mod-cm6 .table-editor td[align="right"] .table-cell-wrapper,
+.markdown-source-view.mod-cm6 .table-editor th[align="right"] .table-cell-wrapper {
+  text-align: right !important;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Handle inline content alignment */
+.markdown-source-view.mod-cm6 .table-editor td[align="center"] .cm-content,
+.markdown-source-view.mod-cm6 .table-editor th[align="center"] .cm-content {
+  text-align: center !important;
+}
+
+.markdown-source-view.mod-cm6 .table-editor td[align="right"] .cm-content,
+.markdown-source-view.mod-cm6 .table-editor th[align="right"] .cm-content {
+  text-align: right !important;
+}
+
+/* Table headings - Edit Mode */
+.markdown-source-view.mod-cm6 .table-editor thead th {
+  font-weight: bold;
+  border-bottom: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+/* Force black borders for headers in light mode - Edit Mode */
+.theme-light .markdown-source-view.mod-cm6 .table-editor thead th {
+  border-bottom-color: black !important;
+}
+
+.theme-light .markdown-source-view.mod-cm6 .table-editor tbody tr:first-child td {
+  border-top-color: black !important;
+}
+
+/* First row border - Edit Mode */
+.markdown-source-view.mod-cm6 .table-editor tbody tr:first-child td {
+  border-top: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+/* Last row border - Edit Mode */
+/* Remove last row border in edit mode since .table-wrapper already has it */
+.markdown-source-view.mod-cm6 .table-editor tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+/* Table cell wrapper - Edit Mode */
+.markdown-source-view.mod-cm6 .table-cell-wrapper {
+  padding: 0;
+}
+
+/* Also override table borders in live preview */
+.markdown-rendered table {
+  border: none !important;
+}
+
+.markdown-rendered table th,
+.markdown-rendered table td {
+  border: none !important;
+}
+
+/* Ensure table headers have bottom border in all modes */
+.markdown-rendered table thead th,
+.markdown-source-view.mod-cm6 .table-editor thead tr {
+  border-bottom: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+.markdown-source-view.mod-cm6 .table-editor thead {
+  border-bottom: var(--border-width-thin) solid var(--table-border-color) !important;
+}
+
+/* Additional rule to ensure header separator is visible */
+.markdown-source-view.mod-cm6 .table-editor thead,
+.markdown-preview-view table thead {
+  border-bottom: var(--border-width-thin) solid var(--table-border-color);
+}
+
+div.el-table>table,
+.table-wrapper {
+  margin: auto !important;
+}

@@ -1,0 +1,31 @@
+/* Dark Theme Variables */
+.theme-dark,
+body.theme-dark {
+  --background-primary: hsl(0, 0%, 16%);
+  --background-primary-alt: hsl(0, 0%, 14%);
+  --background-secondary: hsl(0, 0%, 18%);
+  --background-secondary-alt: hsl(0, 0%, 20%);
+  --background-accent: hsl(0, 1%, 25%);
+  --text-normal: hsl(0, 0%, 86%);
+  --text-muted: hsl(0, 0%, 60%);
+  --text-faint: hsl(0, 0%, 40%);
+  --text-accent: hsl(196, 80%, 77%);
+  --text-accent-hover: hsl(215, 63%, 73%);
+  --link-color: var(--text-accent);
+  --link-external-color: var(--text-accent);
+  --border-color: hsl(0, 0%, 30%);
+  --border-width-thin: 1.36px;
+  --border-width-thick: 2.27px;
+  --table-border-color: white;
+  --list-marker-color: white;
+  --code-background: hsl(0, 1%, 25%);
+  --code-normal: hsl(0, 0%, 86%);
+  --kbd-bg-color: hsl(0, 0%, 16%);
+  --kbd-border-color: hsl(210, 5%, 70%);
+  --tag-background: hsl(0, 0%, 20%);
+  --tag-border-color: hsl(0, 0%, 40%);
+
+  --sidenote-target-border-color: hsl(0, 0%, 59%);
+  --footnotes-border-color: hsl(0, 0%, 59%);
+  --proof-symbol-filter: invert(80%);
+}

@@ -1,0 +1,49 @@
+/* Lists */
+.markdown-preview-view ul,
+.markdown-preview-view ol {
+  margin: 1em 0;
+  padding-left: 2em;
+}
+
+.markdown-preview-view li {
+  margin: 0.5em 0;
+  line-height: var(--font-line-height);
+}
+
+/* Fix list bullet alignment */
+.markdown-preview-view ul > li {
+  display: list-item;
+  list-style-position: outside;
+}
+
+/* Adjust bullet vertical alignment for better visual alignment */
+.markdown-preview-view .list-bullet {
+  vertical-align: middle;
+  position: relative;
+  top: 0.15em;
+  left: -0.1em;
+}
+
+/* Show list markers in preview/rendered mode */
+.markdown-rendered .list-bullet,
+.markdown-preview-view .list-bullet,
+body.theme-light .list-bullet,
+.theme-light .list-bullet {
+  color: #0000 !important;
+  /* color: var(--list-marker-color) !important; */
+}
+
+.list-bullet {
+  color: #0000 !important;
+}
+
+/* Hide list markers in edit mode */
+.markdown-source-view.mod-cm6 .cm-list-marker,
+.theme-light .cm-list-marker {
+  display: none;
+}
+
+/* Task Lists */
+.markdown-preview-view .task-list-item-checkbox {
+  margin-right: 0.5em;
+}

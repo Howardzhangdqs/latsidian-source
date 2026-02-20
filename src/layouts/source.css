@@ -1,0 +1,130 @@
+/* Source Mode Compatibility */
+.markdown-source-view.mod-cm6 .cm-line {
+  font-family: var(--font-text);
+  font-size: var(--font-text-size);
+  line-height: var(--font-line-height);
+}
+
+.markdown-source-view.mod-cm6 .cm-header {
+  font-weight: var(--font-weights-headers);
+  line-height: var(--font-line-height-headers);
+}
+
+/* Different header levels in edit mode */
+.markdown-source-view.mod-cm6 .cm-header-1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1 .cm-header-1 {
+  font-size: 2.5rem !important;
+  line-height: 3.25rem !important;
+  font-weight: bold !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-header-2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 .cm-header-2 {
+  font-size: 1.7rem !important;
+  line-height: 2rem !important;
+  font-weight: bold !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-header-3,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 .cm-header-3 {
+  font-size: 1.4rem !important;
+  font-weight: bold !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-header-4,
+.markdown-source-view.mod-cm6 .HyperMD-header-4 .cm-header-4 {
+  font-size: 1.2rem !important;
+  font-weight: bold !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-header-5,
+.markdown-source-view.mod-cm6 .HyperMD-header-5 .cm-header-5 {
+  font-size: 1rem !important;
+  font-weight: bold !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-header-6,
+.markdown-source-view.mod-cm6 .HyperMD-header-6 .cm-header-6 {
+  font-size: 1rem !important;
+  font-style: italic !important;
+  font-weight: normal !important;
+}
+
+/* Ensure the entire header line has proper styling */
+.markdown-source-view.mod-cm6 .HyperMD-header {
+  position: relative;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  font-size: 2.5rem;
+  line-height: 3.25rem;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  font-size: 1.7rem;
+  line-height: 2rem;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  font-size: 1.4rem;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-4 {
+  font-size: 1.2rem;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-5,
+.markdown-source-view.mod-cm6 .HyperMD-header-6 {
+  font-size: 1rem;
+}
+
+.markdown-source-view.mod-cm6 .cm-strong {
+  font-weight: bold;
+}
+
+.markdown-source-view.mod-cm6 .cm-em {
+  font-style: italic;
+}
+
+.markdown-source-view.mod-cm6 .cm-link {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.markdown-source-view.mod-cm6 .cm-link:hover {
+  color: var(--text-accent-hover);
+  text-decoration: underline;
+}
+
+/* Edit mode blockquote styling */
+.markdown-source-view.mod-cm6 .cm-quote {
+  font-style: italic;
+}
+
+/* Remove default text-indent and padding from HyperMD-quote */
+.markdown-source-view.mod-cm6 .HyperMD-quote {
+  text-indent: 0 !important;
+  padding-inline-start: 0 !important;
+  margin: 1.5em 0 !important;
+  padding: 0.5em 1.5em !important;
+  border-left: 4px solid var(--border-color);
+  background: var(--background-secondary);
+}
+
+/* Hide the ">" symbol in edit mode */
+.markdown-source-view.mod-cm6 .cm-formatting-quote {
+  display: none;
+}
+
+/* Ensure nested blockquotes work properly */
+.markdown-source-view.mod-cm6 .HyperMD-quote-1 {
+  margin-left: 0;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-quote-2 {
+  margin-left: 1.5em;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-quote-3 {
+  margin-left: 3em;
+}

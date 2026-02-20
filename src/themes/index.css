@@ -1,0 +1,4 @@
+/* Import all theme files */
+@import './fonts.css';
+@import './scrollbar.css';
+@import './print.css';

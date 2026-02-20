@@ -1,0 +1,105 @@
+/* LaTeX-style Classes */
+.markdown-preview-view .theorem,
+.markdown-preview-view .lemma,
+.markdown-preview-view .definition,
+.markdown-preview-view .proof {
+  display: block;
+  margin: 12px 0;
+  padding: 1em;
+  background: var(--background-secondary);
+  border-left: 3px solid var(--text-accent);
+}
+
+.markdown-preview-view .theorem::before {
+  content: 'Theorem. ';
+  font-weight: bold;
+  font-style: normal;
+}
+
+.markdown-preview-view .lemma::before {
+  content: 'Lemma. ';
+  font-weight: bold;
+  font-style: normal;
+}
+
+.markdown-preview-view .definition::before {
+  content: 'Definition. ';
+  font-weight: bold;
+  font-style: normal;
+}
+
+.markdown-preview-view .proof::before {
+  content: 'Proof. ';
+  font-style: italic;
+}
+
+.markdown-preview-view .proof::after {
+  content: ' ◾';
+  filter: var(--proof-symbol-filter);
+}
+
+.markdown-preview-view .author {
+  margin: 0.85rem 0;
+  font-variant-caps: small-caps;
+  text-align: center;
+}
+
+.markdown-preview-view .abstract {
+  margin: 2.25rem 0;
+  text-align: center;
+}
+
+.markdown-preview-view .abstract h2 {
+  font-size: 1rem;
+  margin-bottom: -0.2rem;
+}
+
+/* LaTeX Symbol */
+.markdown-preview-view .latex span:nth-child(1) {
+  text-transform: uppercase;
+  font-size: 0.75em;
+  vertical-align: 0.28em;
+  margin-left: -0.48em;
+  margin-right: -0.15em;
+  line-height: 1ex;
+}
+
+.markdown-preview-view .latex span:nth-child(2) {
+  text-transform: uppercase;
+  vertical-align: -0.5ex;
+  margin-left: -0.1667em;
+  margin-right: -0.125em;
+  line-height: 1ex;
+}
+
+/* Math */
+.markdown-preview-view .math-block {
+  margin: 1.5em 0;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+/* Tags */
+.markdown-preview-view .tag {
+  background: var(--tag-background);
+  border: 1px solid var(--tag-border-color);
+  border-radius: 4px;
+  padding: 0 4px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+
+/* Footnotes */
+.markdown-preview-view .footnote-ref {
+  font-size: 0.7em;
+  vertical-align: super;
+  text-decoration: none;
+}
+
+.markdown-preview-view .footnotes {
+  margin-top: 2em;
+  padding-top: 1em;
+  border-top: 1px solid var(--footnotes-border-color);
+  font-size: 0.9em;
+  line-height: 1.5;
+}

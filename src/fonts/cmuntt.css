@@ -1,0 +1,28 @@
+/* Computer Modern Typewriter (CMUNTT) Font */
+@font-face {
+  font-family: 'CMUNTT';
+  font-style: normal;
+  font-weight: normal;
+  src: url('../../fonts/fonnts.com-cmuntt.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'CMUNTT';
+  font-style: italic;
+  font-weight: normal;
+  src: url('../../fonts/fonnts.com-cmuntt.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'CMUNTT';
+  font-style: normal;
+  font-weight: bold;
+  src: url('../../fonts/fonnts.com-cmuntt.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'CMUNTT';
+  font-style: italic;
+  font-weight: bold;
+  src: url('../../fonts/fonnts.com-cmuntt.ttf') format('truetype');
+}

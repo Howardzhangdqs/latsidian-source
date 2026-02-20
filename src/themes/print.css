@@ -1,0 +1,19 @@
+/* Print Styles */
+@media print {
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+
+  .markdown-preview-view h1 {
+    font-size: 24pt;
+  }
+
+  .markdown-preview-view h2 {
+    font-size: 18pt;
+  }
+
+  .markdown-preview-view h3 {
+    font-size: 14pt;
+  }
+}
