@@ -28,13 +28,6 @@
 }
 
 @font-face {
-  font-family: 'SimKai';
-  font-style: normal;
-  font-weight: normal;
-  src: url('./fonts/simkai.ttf') format('truetype');
-}
-
-@font-face {
   font-family: 'SimSun';
   font-style: normal;
   font-weight: normal;
